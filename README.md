@@ -1,77 +1,37 @@
-<!-- Banner -->
-![Eron Bello Banner](https://capsule-render.vercel.app/api?type=waving&color=8B5E3C&height=200&section=header&text=Eron%20Bello%20☕️&fontSize=50&fontColor=F5DEB3&animation=twinkling)
+![Eron Bello, full-stack engineer building AI products](banner.png)
 
-# 👋 Hi, I’m Eron Bello  
+# Eron Bello
 
-💻 **Full Stack Engineer** · 🎨 **Vue.js Specialist** · 🌍 Worked across UK, Germany, Spain, Portugal & Brazil  
+Senior full-stack engineer with 8 years on product teams in the UK, Germany, the US and Brazil. I also build LLM-powered products end to end, and I measure what every step costs.
 
-✨ *“Crafting software like art — clean, scalable, and timeless.”*  
+Today I build the backend of a New York telehealth startup at bmiMD. Before that: Wellhub, Wiley (first engineer on a new team, hired all seven people) and TUI (micro front-ends across 5 products, page loads from 4 s to under 1 s).
 
----
+## AI products I built, 2025 – present
 
-## 🧩 About Me
+The code for these lives in private repositories. Each case study shows how it works and what it measured.
 
-```js
-const eron = {
-  role: "Full Stack Engineer",
-  speciality: "Vue.js Specialist",
-  style: "Clean Architecture & Performance",
-  experience: "6+ years",
-  achievements: [
-    "🏆 NASA Space Apps Challenge – 1st Place",
-    "🌍 Built global-scale apps (UK, DE, PT, ES, US, BR)",
-    "⚡ Improved performance: -75% load time (Vue + Nuxt)",
-    "☁️ Optimized infra: -30% cloud costs (AWS + Kubernetes)"
-  ]
-}
-```
+| Product | What it does | Measured |
+| --- | --- | --- |
+| [Meu Sócio](https://eron.vercel.app/work/meu-socio) | AI assistant for small businesses over WhatsApp, web and mobile. Rust backend of 30 crates, about 1,000 tests | Correct answers from 41.7% to 94.8%; hybrid retrieval found the right fact in the top 6 99.3% of the time |
+| [Kamly](https://eron.vercel.app/work/kamly) | Product link to vertical video ad: LLM script, ElevenLabs voice, shots on serverless GPU, Remotion | US$ 0.155 of GPU per five-shot ad, 59 s end to end |
+| [Clipa](https://eron.vercel.app/work/clipa) | Long videos to vertical clips that keep the speaker in frame, with YOLO speaker tracking and NVENC | Whisper turbo at US$ 0.02–0.035 per audio hour vs US$ 0.23 for AssemblyAI |
+| [Agent queue](https://eron.vercel.app/work/agent-queue) | Coding agents that take a GitHub issue to a deployed change, behind tests and a reviewer agent | Opus orchestrating Haiku cost 3x less than Opus alone on the same hidden tests |
 
----
+## Public repositories
 
-## 🚀 Featured Projects
+- [rust4u-service](https://github.com/Eronbello/rust4u-service): bounty platform for Rust projects, Axum and SQLx
+- [rust-vault](https://github.com/Eronbello/rust-vault): CLI password manager in Rust, AES-GCM and Argon2
+- [go-distributed-cache](https://github.com/Eronbello/go-distributed-cache): distributed cache in Go with consistent hashing
+- [loadbuster](https://github.com/Eronbello/loadbuster): HTTP load and stress testing CLI in Go
+- [portfolio-v1](https://github.com/Eronbello/portfolio-v1): my portfolio at eron.vercel.app, Nuxt 3 with three.js and GSAP
 
-- 🧭 [**Nuxt SEO Starter**](#) → Boilerplate for SEO-ready apps with Nuxt 3 + SSR  
-- 📊 [**Vue Dashboard Kit**](#) → Reusable dashboard (Vue 3 + Pinia + Tailwind)  
-- 🛠️ [**Full Stack SaaS**](#) → Vue frontend + Rust/Golang backend API  
-- 🎨 [**UI Component Library**](#) → Custom design system with Vue 3 + Storybook  
+## Stack
 
----
+**AI:** LLM apps, RAG, embeddings and hybrid search, evaluation sets, tool calling, AI agents, OpenAI and Claude APIs, Whisper, ElevenLabs
+**Backend:** Rust (Axum, Tokio, sqlx), Node.js, NestJS, Go, PHP (Laravel), PostgreSQL, MongoDB
+**Frontend and mobile:** TypeScript, Vue, Nuxt, React, React Native and Expo, Remotion
+**Cloud:** AWS, Kubernetes, Docker, GitHub Actions, Railway, Runpod serverless GPU
 
-## 🛠️ Tech Stack
+1st place, data analysis, NASA Space Apps Challenge 2019.
 
-**Frontend:**  
-![Vue.js](https://img.shields.io/badge/Vue.js-8B5E3C?style=flat-square&logo=vuedotjs&logoColor=F5DEB3) 
-![Nuxt.js](https://img.shields.io/badge/Nuxt-5C4033?style=flat-square&logo=nuxt.js&logoColor=F5DEB3) 
-![TypeScript](https://img.shields.io/badge/TypeScript-6B4226?style=flat-square&logo=typescript&logoColor=F5DEB3) 
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-8C7853?style=flat-square&logo=tailwind-css&logoColor=F5DEB3)  
-
-**Backend:**  
-![Node.js](https://img.shields.io/badge/Node.js-5A3E2B?style=flat-square&logo=node.js&logoColor=F5DEB3) 
-![Rust](https://img.shields.io/badge/Rust-4E342E?style=flat-square&logo=rust&logoColor=F5DEB3) 
-![Go](https://img.shields.io/badge/Go-3E2723?style=flat-square&logo=go&logoColor=F5DEB3)  
-
-**DevOps & Cloud:**  
-![AWS](https://img.shields.io/badge/AWS-6F4E37?style=flat-square&logo=amazon-aws&logoColor=FFDD99) 
-![Kubernetes](https://img.shields.io/badge/Kubernetes-5D4037?style=flat-square&logo=kubernetes&logoColor=F5DEB3) 
-![Docker](https://img.shields.io/badge/Docker-4E342E?style=flat-square&logo=docker&logoColor=F5DEB3) 
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-3E2723?style=flat-square&logo=github-actions&logoColor=F5DEB3)  
-
----
-
-## 📈 GitHub Insights
-
-![Eron's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Eronbello&show_icons=true&theme=gruvbox)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Eronbello&layout=compact&theme=gruvbox)  
-![Streak](https://streak-stats.demolab.com?user=Eronbello&theme=gruvbox&hide_border=true)  
-
----
-
-## 🌐 Connect with Me
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-eron.vercel.app-6F4E37?style=for-the-badge&logo=vercel&logoColor=F5DEB3)](https://eron.vercel.app)  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-eronbello-4E342E?style=for-the-badge&logo=linkedin&logoColor=F5DEB3)](https://www.linkedin.com/in/eronbello)  
-[![GitHub](https://img.shields.io/badge/GitHub-EronBello-3E2723?style=for-the-badge&logo=github&logoColor=F5DEB3)](https://github.com/Eronbello)  
-
----
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=8B5E3C&height=100&section=footer)
+[eron.vercel.app](https://eron.vercel.app) | [linkedin.com/in/eronbello](https://www.linkedin.com/in/eronbello)

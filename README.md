@@ -27,10 +27,10 @@ The code for these lives in private repositories. Each case study shows how it w
 
 ## Stack
 
-**AI:** LLM apps, RAG, embeddings and hybrid search, evaluation sets, tool calling, AI agents, OpenAI and Claude APIs, Whisper, ElevenLabs
-**Backend:** Rust (Axum, Tokio, sqlx), Node.js, NestJS, Go, PHP (Laravel), PostgreSQL, MongoDB
-**Frontend and mobile:** TypeScript, Vue, Nuxt, React, React Native and Expo, Remotion
-**Cloud:** AWS, Kubernetes, Docker, GitHub Actions, Railway, Runpod serverless GPU
+- **AI:** LLM apps, RAG, embeddings and hybrid search, evaluation sets, tool calling, AI agents, OpenAI and Claude APIs, Whisper, ElevenLabs
+- **Backend:** Rust (Axum, Tokio, sqlx), Node.js, NestJS, Go, PHP (Laravel), PostgreSQL, MongoDB
+- **Frontend and mobile:** TypeScript, Vue, Nuxt, React, React Native and Expo, Remotion
+- **Cloud:** AWS, Kubernetes, Docker, GitHub Actions, Railway, Runpod serverless GPU
 
 1st place, data analysis, NASA Space Apps Challenge 2019.
 
